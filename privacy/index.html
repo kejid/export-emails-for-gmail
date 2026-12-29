@@ -23,15 +23,16 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="date">Export Emails for Gmail. Last updated: December 25, 2026.</p>
+  <p class="date">Export Emails for Gmail. Last updated: December 29, 2026.</p>
 
-  <p class="short"><strong>In short:</strong> the extension reads the email list you choose and turns it into a CSV file inside your browser. Your emails are never sent to us or to anyone else. There is no account, no server of ours, no analytics and no ads.</p>
+  <p class="short"><strong>In short:</strong> the extension reads the email list you choose and turns it into an Excel, CSV or PDF file inside your browser. Your emails are never sent to us or to anyone else. There is no account, no server of ours, no analytics and no ads.</p>
 
   <h2>What the extension does</h2>
-  <p>You open a list in Gmail (a search, a label or the inbox) and press the extension button. The extension reads that list and offers to save it as a CSV file on your computer.</p>
+  <p>You open a list in Gmail (a search, a label or the inbox) and press the extension button. The extension reads that list and offers to save it as an Excel, CSV or PDF file on your computer.</p>
+  <p>For a PDF, your browser loads the pictures inside the emails from Google, as Gmail does when you open an email. A sender may be able to tell from this that the email was opened. You can switch the pictures off in the panel. Pictures in spam are never loaded.</p>
 
   <h2>Your consent</h2>
-  <p>Before the first export the extension tells you what it will read and asks you to agree. Until you do, it reads no emails.</p>
+  <p>Before the first export the extension tells you what it will read and asks you to agree. Until you do, it reads no emails. If it starts to read more than you agreed to, it asks again.</p>
 
   <h2>What it reads</h2>
   <p>It works only on <code>mail.google.com</code>. After you press the button, it reads these details of the emails in the open list:</p>
@@ -40,15 +41,17 @@
     <li>name and address of the sender, and the recipients of emails you sent;</li>
     <li>subject;</li>
     <li>preview, the first words of the text;</li>
+    <li>the full text of each email, only if "Full text of each email" is ticked or PDF is chosen when you press a download button;</li>
     <li>the numbers Gmail gives to emails, which are used for the links and to avoid repeats.</li>
   </ul>
-  <p>To read a list longer than one page, the extension repeats the request that the Gmail page itself makes for its list. For this it keeps Gmail's latest list request, with its technical headers, in the memory of the open tab. The repeated request goes only to <code>mail.google.com</code>. All of this is gone when you close or reload the tab.</p>
-  <p>The extension does not open, mark, move, delete or send emails. It does not download attachments and does not ask for your password.</p>
+  <p>To read a list longer than one page, the extension repeats the request that the Gmail page itself makes for its list. For this it keeps Gmail's latest list request, with its technical headers, in the memory of the open tab. To read the full text, it asks Gmail for the print page of each email. These requests go only to <code>mail.google.com</code>. The texts stay in the memory of the tab until they are saved in your file. All of this is gone when you close or reload the tab.</p>
+  <p>The extension does not mark, move, delete or send emails, and unread emails stay unread. It does not download attachments and does not ask for your password.</p>
 
   <h2>What it keeps on your device</h2>
   <ul>
-    <li>The CSV file, when you press a download button. It is an ordinary file, and only you decide what happens to it.</li>
+    <li>The Excel, CSV or PDF file, when you press a download button. It is an ordinary file, and only you decide what happens to it.</li>
     <li>The numbers of the emails you have downloaded, so that next time it can offer only the new ones. They are kept in the extension's storage in your browser, without addresses, subjects or text. Chrome deletes this storage when you remove the extension.</li>
+    <li>Your choices in the panel: the full text or the first words, pictures or no pictures, and the kind of file.</li>
     <li>A mark that you have agreed to the use of your data as described here.</li>
   </ul>
 
